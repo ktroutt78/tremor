@@ -1,17 +1,17 @@
 {
-  "parquet": "quakes-2026-12-07.parquet",
-  "majors": "majors-2026-12-07.parquet",
+  "parquet": "quakes-2026-12-15.parquet",
+  "majors": "majors-2026-12-15.parquet",
   "land": "land.geojson",
   "borders": "borders.geojson",
   "labels": "labels.json",
   "cities": "cities.json",
-  "built_at": "2026-12-07T18:27:38Z",
+  "built_at": "2026-12-15T00:32:29Z",
   "coverage_start": "2015-01-01T05:01:10Z",
-  "coverage_end": "2026-12-07T15:23:20Z",
-  "event_count": 88931,
+  "coverage_end": "2026-12-14T21:03:25Z",
+  "event_count": 89064,
   "major_count": 1587,
   "min_magnitude": 4.5,
-  "bytes": 3262040,
+  "bytes": 3266514,
   "monthly": {
     "2015-01": 555,
     "2015-02": 520,
@@ -154,9 +154,9 @@
     "2026-07": 797,
     "2026-08": 780,
     "2026-09": 649,
-    "2026-10": 928,
-    "2026-11": 514,
-    "2026-12": 105
+    "2026-10": 932,
+    "2026-11": 534,
+    "2026-12": 214
   },
   "source": "USGS ComCat via fdsnws/event/1"
 }
